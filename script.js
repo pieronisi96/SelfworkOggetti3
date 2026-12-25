@@ -55,7 +55,7 @@ let bowling = {
         if (nomeNuovoGiocatore != '') {
             
             this.listaGiocatori.push({
-            nome: nomeNuovoGiocatore,
+            nomeGiocatore: nomeNuovoGiocatore,
             punteggio : []
 
             });
